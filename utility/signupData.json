@@ -1,0 +1,32 @@
+{
+  "baseUrl": "https://automationexercise.com/",
+  "newUserSignup": {
+    "name": "Sachin Tiwari",
+    "email": "Sachinexample@gmail.com"
+  },
+  "accountInfo": {
+    "title": "Mr",
+    "name": "Sachin Kumar Tiwari",
+    "email": "Sachinexample@gmail.com",
+    "password": "Sachin306",
+    "dateOfBirth": {
+      "day": "29",
+      "month": "8",
+      "year": "2000"
+    },
+    "newsletter": true,
+    "specialOffers": true
+  },
+  "addressInfo": {
+    "firstName": "Sachin Kumar",
+    "lastName": "Tiwari",
+    "company": "Wipro",
+    "address1": "Logix Bloosm Zest",
+    "address2": "Noida Sec 143",
+    "country": "India",
+    "state": "Uttar Pardesh",
+    "city": "Noida",
+    "zipcode": "24007",
+    "mobileNumber": "7903809668"
+  }
+}
